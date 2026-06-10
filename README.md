@@ -1,4 +1,4 @@
-# webnews.in — React + Vite + Tailwind
+# webnews — React + Vite + Tailwind
 
 The Kannada technology news portal **webnews.in** (_ತಂತ್ರಜ್ಞಾನದ ನಾಡಿಮಿಡಿತ_), rebuilt
 as a single-page React app with Vite and Tailwind CSS.
