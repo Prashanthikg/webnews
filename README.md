@@ -28,7 +28,7 @@ npm run preview  # serve the production build locally
 | `/section/:key` | Section page — one component, seven verticals | `src/pages/Section.jsx` |
 | `/article/:slug` | Long-read article with reading-progress bar | `src/pages/Article.jsx` |
 
-Section keys: `tech`, `agri`, `ai`, `start`, `gadg`, `cyber`, `policy`.
+Section keys: `tech`, `agri`, `start`, `gadg`, `cyber`, `policy`.
 
 ## Structure
 
